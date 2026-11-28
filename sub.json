@@ -1,0 +1,74 @@
+{
+  "schedule": [
+    {
+      "code": "X731",
+      "course_no": "CORDI 101",
+      "title": "Cordillera: History & Socio-Cultural Heritage",
+      "lec": 3,
+      "lab": 0,
+      "teacher": "Minerva D. Agabas, LPT",
+      "schedule": "TTh / 4-5:30PM",
+      "room": "A5"
+    },
+    {
+      "code": "X732",
+      "course_no": "HCI102",
+      "title": "Human Computer Interaction 2",
+      "lec": 2,
+      "lab": 1,
+      "teacher": "Kelly Joe P. Pacia",
+      "schedule": "MW / 2:30-4PM",
+      "room": "Room 206"
+    },
+    {
+      "code": "X733",
+      "course_no": "IPT102",
+      "title": "Integrative Programming Technologies 2",
+      "lec": 2,
+      "lab": 1,
+      "teacher": "Mike Anthony D. Gragasin",
+      "schedule": "S / 9AM-12PM",
+      "room": "Room 207"
+    },
+    {
+      "code": "X734",
+      "course_no": "MS102",
+      "title": "Quantitative Methods (incl. Modeling and Simulation)",
+      "lec": 2,
+      "lab": 1,
+      "teacher": "Nerizza O. Gullod",
+      "schedule": "TTh / 2:30-4PM",
+      "room": "Room 207"
+    },
+    {
+      "code": "X735",
+      "course_no": "PEACE & IPED 12",
+      "title": "Peace Education with focus on Indigenous Peoples' Education & the Bodong System",
+      "lec": 3,
+      "lab": 0,
+      "teacher": "Jordine D. Umayam",
+      "schedule": "TTh / 8-9:30AM",
+      "room": "A10"
+    },
+    {
+      "code": "X736",
+      "course_no": "PI 11",
+      "title": "Life & Works of Rizal",
+      "lec": 3,
+      "lab": 0,
+      "teacher": "William P. Gusimat JR., R.Crim",
+      "schedule": "MW / 8-9:30AM",
+      "room": "102"
+    },
+    {
+      "code": "X737",
+      "course_no": "SIA102",
+      "title": "Systems Integration and Architecture 2",
+      "lec": 2,
+      "lab": 1,
+      "teacher": "Aiza A. Baccoy, LPT",
+      "schedule": "MW / 9:30-11AM",
+      "room": "Room 207"
+    }
+  ]
+}
